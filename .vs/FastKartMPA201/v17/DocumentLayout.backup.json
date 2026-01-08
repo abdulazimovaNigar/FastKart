@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67FFDF7D-9320-48F7-955E-5B8CBDA0465F}|FastKartMPA201\\FastKartMPA201.csproj|d:\\2442r\\cff\\csharp\\fastkartmpa201\\fastkartmpa201\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67FFDF7D-9320-48F7-955E-5B8CBDA0465F}|FastKartMPA201\\FastKartMPA201.csproj|solutionrelative:fastkartmpa201\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67FFDF7D-9320-48F7-955E-5B8CBDA0465F}|FastKartMPA201\\FastKartMPA201.csproj|d:\\2442r\\cff\\csharp\\fastkartmpa201\\fastkartmpa201\\viewmodels\\userviewmodel\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67FFDF7D-9320-48F7-955E-5B8CBDA0465F}|FastKartMPA201\\FastKartMPA201.csproj|solutionrelative:fastkartmpa201\\viewmodels\\userviewmodel\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67FFDF7D-9320-48F7-955E-5B8CBDA0465F}|FastKartMPA201\\FastKartMPA201.csproj|d:\\2442r\\cff\\csharp\\fastkartmpa201\\fastkartmpa201\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67FFDF7D-9320-48F7-955E-5B8CBDA0465F}|FastKartMPA201\\FastKartMPA201.csproj|solutionrelative:fastkartmpa201\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67FFDF7D-9320-48F7-955E-5B8CBDA0465F}|FastKartMPA201\\FastKartMPA201.csproj|d:\\2442r\\cff\\csharp\\fastkartmpa201\\fastkartmpa201\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67FFDF7D-9320-48F7-955E-5B8CBDA0465F}|FastKartMPA201\\FastKartMPA201.csproj|solutionrelative:fastkartmpa201\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\FastKartMPA201\\ViewModels\\UserViewModel\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "FastKartMPA201\\ViewModels\\UserViewModel\\RegisterVM.cs",
+              "ToolTip": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\FastKartMPA201\\ViewModels\\UserViewModel\\RegisterVM.cs",
+              "RelativeToolTip": "FastKartMPA201\\ViewModels\\UserViewModel\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T10:24:07.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\FastKartMPA201\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "FastKartMPA201\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\FastKartMPA201\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "FastKartMPA201\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T10:18:50.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\FastKartMPA201\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "FastKartMPA201\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\FastKartMPA201\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "FastKartMPA201\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIBAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T14:09:30.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\FastKartMPA201\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FastKartMPA201\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\2442r\\CFF\\csharp\\FastKartMPA201\\FastKartMPA201\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FastKartMPA201\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAAHEAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T13:42:45.769Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
